@@ -1,0 +1,30 @@
+{
+  "name": "api.mongo",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000A\u0000p\u0000i\u0000.\u0000M\u0000o\u0000n\u0000g\u0000o\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neuzap963/Api.Mongo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/neuzap963/Api.Mongo/issues"
+  },
+  "homepage": "https://github.com/neuzap963/Api.Mongo#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
